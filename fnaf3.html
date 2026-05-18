@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="shortcut icon" href="./assets/favicon/favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="./assets/css/libs.bundle.css" />
+  <link rel="stylesheet" href="./assets/css/theme.bundle.css" />
+  <title>666</title>
+    <style>
+      body {
+        background-color: black;
+        color: white;
+      }
+
+      p, h2, h3, h4 {
+        color: white;
+      }
+
+      a {
+        color: crimson!important;
+      }
+    </style>
+</head>
+
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-expand-lg navbar-light">
+    <div class="container">
+
+      <a class="navbar-brand" href="index.html">
+        <div class="avatar avatar-xxl">
+          <!-- change ta photo ici  -->
+          <img src="./assets/img/fnafpdp.jpg" class="avatar-img rounded-circle" />
+        </div>
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+        aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Collapse - permet de rendre le menu responsive -->
+      <div class="collapse navbar-collapse" id="navbarCollapse">
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse"
+          aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+          <i class="fe fe-x"></i>
+        </button>
+
+        <!-- Navigation -->
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="#"> Lien #1 </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> Lien #2 </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#"> Lien #3 </a>
+          </li>
+        </ul>
+
+        <!-- Button -->
+        <a class="navbar-btn btn btn-sm btn-primary lift ms-auto" href="...">Button</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- IMAGE -->
+  <!-- ICI DANS LA BALISE <section> je viens modifier l'attribut style pour CHANGER L'IMAGE -->
+  <section class="py-12 py-md-15 bg-cover" style="background-image: url('assets/img/fontfnaf.png')">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-lg-7 text-center">
+          <!-- Heading -->
+          <h1 class="display-2 fw-bold text-white">FNAF</h1>
+
+          <!-- Text -->
+          <p class="lead mb-0 text-white-75"> (O^O)</p>
+        </div>
+      </div>
+      <!-- / .row -->
+    </div>
+    <!-- / .container -->
+  </section>
+
+  <!-- HEADER -->
+  <section class="pt-8 pt-md-11">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-9 col-xl-8">
+
+          <!-- TITRE -->
+          <h1 class="display-4 text-center"> FNAF un jeu au mille easter egg</h1>
+
+          <p class="lead mb-7 text-center text-muted">Five Nights at Freddy’s est une série de jeux vidéo indépendants
+            de type survival horror en point-and-click, créée par Scott Cawthon. </p>
+
+          <figure class="figure mb-7">
+            <!-- Image -->
+            <img class="figure-img img-fluid rounded lift lift-lg w-100" src="assets/img/fnaf1.jpg" />
+            <!-- Légende -->
+            <figcaption class="figure-caption text-center">image d'un easter egg connue</figcaption>
+          </figure>
+
+          <!-- Meta -->
+          <div class="row align-items-center py-5 border-top border-bottom">
+            <div class="col-auto">
+              <!-- Avatar -->
+              <div class="avatar avatar-lg">
+                <img src="assets/img/fnafpdp.jpg" class="avatar-img rounded-circle" />
+              </div>
+            </div>
+
+            <div class="col ms-n5">
+              <!-- Name -->
+              <h6 class="text-uppercase mb-0">starlight</h6>
+              <!-- Date -->
+              <p class="fs-sm text-muted"></p>
+            </div>
+            <div class="col-auto"></div>
+          </div>
+        </div>
+      </div>
+      <!-- / .row -->
+    </div>
+    <!-- / .container -->
+  </section>
+
+  <!-- SECTION -->
+  <section class="pt-6 pt-md-8">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-9 col-xl-8">
+          <!-- Heading -->
+          <h2 class="fw-bold"></h2>
+
+          <!-- Text -->
+          <p>Dans les premiers jeux, le joueur incarne un gardien de nuit devant survivre pendant cinq nuits dans une
+            pizzeria où des animatroniques deviennent hostiles la nuit.Le gameplay repose sur la surveillance via des
+            caméras et la gestion limitée de l’électricité pour se protéger en fermant des portes ou en allumant des
+            lumières.</p>
+        </div>
+      </div>
+      <!-- / .row -->
+    </div>
+    <!-- / .container -->
+  </section>
+
+  <!-- SECTION CAROUSEL -->
+  <section class="pt-6 pt-md-8">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-lg-11 col-xl-10">
+          <!-- Slider -->
+          <div data-flickity='{"wrapAround": true, "pageDots": false, "imagesLoaded": true, "adaptiveHeight": true}'>
+            <div class="w-100">
+              <img src="./assets/img/baterie.png" class="img-fluid rounded w-100" />
+            </div>
+            <div class="w-100">
+              <img src="./assets/img/foxy.png" class="img-fluid rounded w-100" />
+            </div>
+            <div class="w-100">
+              <img src="./assets/img/lumi.png" class="img-fluid rounded w-100" />
+            </div>
+            <div class="w-100">
+              <img src="./assets/img/porte.png" class="img-fluid rounded w-100" />
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- / .row -->
+    </div>
+    <!-- / .container -->
+  </section>
+
+  <!-- SECTION -->
+  <section class="pt-6 pt-md-8">
+    <div class="container">
+      <div class="row justify-content-center">
+        <div class="col-12 col-md-10 col-lg-9 col-xl-8">
+          <!-- TITRE -->
+          <h3 class="fw-bold"></h3>
+
+          <!-- PARAGRAPHE -->
+          <p class="mb-7">Five Nights at Freddy’s est une série de jeux d’horreur où tu incarnes un gardien de nuit dans une pizzeria hantée par des animatroniques qui veulent te tuer. Tu dois survivre en les surveillant avec des caméras et en gérant l’électricité pour fermer les portes.
+
+La saga a évolué avec plusieurs jeux, une histoire cachée pleine de mystères (enfants disparus, secrets), et un énorme succès sur Internet. Elle compte aujourd’hui de nombreux épisodes, livres et films, et a marqué la culture du jeu vidéo indépendant.</p>
+        </div>
+      </div>
+      <!-- / .row -->
+    </div>
+    <!-- / .container -->
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 py-md-11 ">
+    <div class="container">
+      <div class="row">
+        <div class="col-12 col-md-4 col-lg-3">
+          <!-- Brand -->
+          <img src="./assets/img/fnafpdp.jpg" alt="..." class="footer-brand img-fluid mb-2" />
+
+          <!-- Text -->
+          <p class="text-gray-700 mb-2"></p>
+
+          <!-- Social -->
+          <ul class="list-unstyled list-inline list-social mb-6 mb-md-0">
+            <li class="list-inline-item list-social-item me-3">
+              <a href="#!" class="text-decoration-none">
+                <img src="./assets/img/icons/social/instagram.svg" class="list-social-icon" alt="..." />
+              </a>
+            </li>
+            <li class="list-inline-item list-social-item me-3">
+              <a href="#!" class="text-decoration-none">
+                <img src="./assets/img/icons/social/facebook.svg" class="list-social-icon" alt="..." />
+              </a>
+            </li>
+            <li class="list-inline-item list-social-item">
+              <a href="#!" class="text-decoration-none">
+                <img src="./assets/img/icons/social/pinterest.svg" class="list-social-icon" alt="..." />
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4 col-lg-2"></div>
+        <div class="col-6 col-md-4 col-lg-2"></div>
+        <div class="col-6 col-md-4 offset-md-4 col-lg-2 offset-lg-0"></div>
+        <div class="col-6 col-md-4 col-lg-2">
+          <!-- Heading -->
+          <h6 class="fw-bold text-uppercase text-gray-700">Navigation</h6>
+
+          <!-- List -->
+          <ul class="list-unstyled text-muted mb-0">
+            <li class="mb-3">
+              <a href="#" class="text-reset">Link Footer #1</a>
+            </li>
+            <li class="mb-3">
+              <a href="#" class="text-reset">Link Footer #2</a>
+            </li>
+            <li class="mb-3">
+              <a href="#" class="text-reset">Link Footer #3</a>
+            </li>
+            <li>
+              <a href="#" class="text-reset">Link Footer #4</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- / .row -->
+    </div>
+    <!-- / .container -->
+  </footer>
+
+  <!-- JAVASCRIPT -->
+  <script src="./assets/js/vendor.bundle.js"></script>
+  <script src="./assets/js/theme.bundle.js"></script>
+</body>
+
+</html>
